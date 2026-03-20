@@ -116,4 +116,4 @@ A few things I believe that shape how I work:
 
 ---
 
-*Currently open to remote QA engineering and SDET roles. If you're building something that needs to work reliably and you want someone who cares about the architecture behind that, let's talk.*
+*Currently open to remote QA engineering and SDET roles OR in-person or hybrid QA Engineering and SDET roles in the Phoenix area. If you're building something that needs to work reliably and you want someone who cares about the architecture behind that, let's talk.*
